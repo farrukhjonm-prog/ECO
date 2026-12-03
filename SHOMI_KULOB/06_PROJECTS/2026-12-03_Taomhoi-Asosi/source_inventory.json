@@ -1,0 +1,23 @@
+{
+  "photos": [
+    "01_SOURCE_PHOTOS/hall_vertical_01.webp",
+    "01_SOURCE_PHOTOS/hall_wide_01.webp",
+    "01_SOURCE_PHOTOS/hall_wide_02.webp",
+    "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
+    "01_SOURCE_PHOTOS/presenter_girl_01.jpg"
+  ],
+  "videos": [],
+  "logo": [
+    "03_LOGO/logo_bbq_shomi_kulob.jpg",
+    "03_LOGO/logo_shomi_kulob_official.png"
+  ],
+  "menu": [
+    "04_MENU/card_farel_zhareny.jpg",
+    "04_MENU/card_osh_1_ba_1.jpg",
+    "04_MENU/card_shashliki_farsh.jpg",
+    "04_MENU/card_tabaka_na_mangal.jpg",
+    "04_MENU/card_zharenaya_sarel.jpg",
+    "04_MENU/menu_goryachie_zakuski_01.jpg"
+  ],
+  "audio": []
+}
