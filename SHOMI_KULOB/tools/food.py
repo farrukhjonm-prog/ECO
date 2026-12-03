@@ -44,7 +44,11 @@ def price_badge(portion, amount, currency, s, d=270):
     y = int(20 * s) + D * 0.5
     for txt, size, wgt, dy in ((portion, 34, 600, -0.30), (amount, 118, 700, 0.0),
                                (currency, 34, 700, 0.30)):
+        if not txt:
+            continue
         f = gfx.font("Oswald", size * s, wgt)
+        while f.getlength(txt) > D * 0.74 and f.size > 20:
+            f = gfx.font("Oswald", f.size - 4, wgt)
         layer = gfx.text_layer(txt, f, gfx.WHITE, s, shadow=False)
         sh.alpha_composite(layer, (int(cx - layer.width / 2), int(y + dy * D - layer.height / 2)))
     return sh
@@ -136,3 +140,19 @@ def strip(els, sc, s):
                     t0=t0, t1=t1 - 0.3, anim="fade", din=0.4))
     els.append(dict(img=comb, cx=540, cy=sc.get("cy", 1420), t0=t0 + 0.1, t1=t1 - 0.3,
                     anim="fade", din=0.4))
+
+
+def poster(els, sc, s):
+    """Show a supplied poster unmodified (uniform scale only) with a soft shadow."""
+    t0, t1 = sc["start"], sc["end"]
+    im = Image.open(ROOT / sc["poster"]).convert("RGBA")
+    w = int(sc.get("w", 1000) * s)
+    im = im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
+    pad = int(40 * s)
+    out = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    m = Image.new("L", out.size, 0)
+    ImageDraw.Draw(m).rectangle((pad, pad + int(12 * s), pad + im.width, pad + im.height + int(12 * s)),
+                                fill=170)
+    out.putalpha(m.filter(ImageFilter.GaussianBlur(18 * s)))
+    out.alpha_composite(im, (pad, pad))
+    els.append(dict(img=out, cx=540, cy=sc.get("cy", 960), t0=t0, t1=None, anim="zoom", din=0.9))

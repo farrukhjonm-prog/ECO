@@ -56,6 +56,10 @@ def srt(variant):
         elif sc["type"] == "dish":
             p = sc["price"]
             txt = " ".join(sc["name"]) + f"\n{p['portion']} — {p['amount']} {p['currency']}"
+        elif sc["type"] == "poster":
+            txt = sc.get("subtitle", "")
+            if not txt:
+                continue
         elif sc["type"] == "end":
             txt = "ШОМИ КУЛОБ — ҲАМИН ҲОЛО ФАРМОИШ ДИҲЕД!\n+992 934 41 41 41 · @shomi_kulob_restourant"
         else:

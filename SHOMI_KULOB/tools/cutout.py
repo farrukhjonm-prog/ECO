@@ -61,9 +61,13 @@ def dish_cutout(path, box, ellipse, width, feather=0.10, sharpen=True, core=0.75
         img = img.filter(ImageFilter.UnsharpMask(radius=2, percent=55, threshold=2))
     W, H = img.size
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-    cx, cy, rx, ry = ellipse
-    d = np.sqrt(((xx / W - cx) / rx) ** 2 + ((yy / H - cy) / ry) ** 2)
-    m = np.clip((1.0 - d) / feather, 0, 1)
+    if ellipse:
+        cx, cy, rx, ry = ellipse
+        d = np.sqrt(((xx / W - cx) / rx) ** 2 + ((yy / H - cy) / ry) ** 2)
+        m = np.clip((1.0 - d) / feather, 0, 1)
+    else:  # rectangular photo card: only the soft edge feather below
+        d = np.zeros((H, W), np.float32)
+        m = np.ones((H, W), np.float32)
     # Key out pure white menu paper, but only outside the protected core.
     a = np.asarray(img).astype(np.float32)
     whiteness = np.clip((a.min(-1) - wmin) / 25, 0, 1) * (a.max(-1) - a.min(-1) < 25)

@@ -90,6 +90,8 @@ def build_elements(variant, s):
             food.logo_intro(els, sc, s)
         elif kind == "dish":
             food.dish(els, sc, s)
+        elif kind == "poster":
+            food.poster(els, sc, s)
         elif kind == "strip":
             food.strip(els, sc, s)
     return els

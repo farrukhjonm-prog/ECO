@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-03",
+  "name": "Taomhoi-Asosi",
+  "seed": 1203,
+  "style": "warm_groove",
+  "bpm": 120,
+  "master": [
+    1080,
+    1920
+  ],
+  "concept": "Dark-marble premium promo for five main dishes; each dish card (official photo, burned-in text bands cropped out) gets its own 5 s block with name, price badge and order strip. Names and prices copied verbatim from the official dish cards in 04_MENU/card_*.jpg. Ends with the supplied 'Шоми Кӯлоб' poster shown unmodified over its own blurred copy.",
+  "source_check": {
+    "items": [
+      [
+        "ОШ 1 БА 1",
+        "40С"
+      ],
+      [
+        "ТАБАКА НА МАНГАЛ",
+        "60С"
+      ],
+      [
+        "ФАРЕЛ ЖАРЕНЫ",
+        "150С / КИЛО"
+      ],
+      [
+        "ЖАРЕНАЯ САРЁЛ",
+        "70С"
+      ],
+      [
+        "ШАШЛИКИ ФАРШ",
+        "26с"
+      ]
+    ]
+  },
+  "caption": "🔥 Гурусна шудед? Хӯрокҳои дӯстдоштаи шумо дар Шоми Кӯлоб!\n\n1. ОШ 1 БА 1 — 40С\n2. ТАБАКА НА МАНГАЛ — 60С\n3. ФАРЕЛ ЖАРЕНЫ — 150С / КИЛО\n4. ЖАРЕНАЯ САРЁЛ — 70С\n5. ШАШЛИКИ ФАРШ — 26с\n\n📞 Ҳамин ҳоло фармоиш диҳед: +992 934 41 41 41\n📞 550 25 32 32\n📍 Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат\n📷 Instagram: @shomi_kulob_restourant\n\nХуш омадед!\n\n#ШомиКулоб #shomi_kulob_restourant #Кулоб #Kulob #Тоҷикистон #Tajikistan #ош #плов #шашлык #табака #food #restaurant #reels",
+  "variants": {
+    "Reels": {
+      "duration": 42,
+      "scenes": [
+        {
+          "type": "logo_intro",
+          "start": 0,
+          "end": 2.5,
+          "logo": "03_LOGO/logo_shomi_kulob_official.png"
+        },
+        {
+          "type": "lines",
+          "start": 2.5,
+          "end": 6,
+          "lines": [
+            [
+              [
+                "Гурусна",
+                "w"
+              ],
+              [
+                "шудед?",
+                "w"
+              ]
+            ],
+            [
+              [
+                "Хӯрокҳои",
+                "gold",
+                108
+              ]
+            ],
+            [
+              [
+                "дӯстдоштаи шумо",
+                "w"
+              ]
+            ],
+            [
+              [
+                "дар Шоми Кӯлоб!",
+                "gold"
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "strip",
+          "start": 6,
+          "end": 31
+        },
+        {
+          "type": "dish",
+          "start": 6,
+          "end": 11,
+          "index": "1",
+          "name": [
+            "ОШ 1 БА 1"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "40С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_osh_1_ba_1.jpg",
+            "box": [
+              60,
+              170,
+              1020,
+              950
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 11,
+          "end": 16,
+          "index": "2",
+          "name": [
+            "ТАБАКА НА МАНГАЛ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "60С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_tabaka_na_mangal.jpg",
+            "box": [
+              60,
+              140,
+              1020,
+              930
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 16,
+          "end": 21,
+          "index": "3",
+          "name": [
+            "ФАРЕЛ ЖАРЕНЫ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "150С",
+            "currency": "/ КИЛО",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_farel_zhareny.jpg",
+            "box": [
+              0,
+              260,
+              1080,
+              900
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 21,
+          "end": 26,
+          "index": "4",
+          "name": [
+            "ЖАРЕНАЯ САРЁЛ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "70С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_zharenaya_sarel.jpg",
+            "box": [
+              40,
+              170,
+              1040,
+              980
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 26,
+          "end": 31,
+          "index": "5",
+          "name": [
+            "ШАШЛИКИ ФАРШ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "26с",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_shashliki_farsh.jpg",
+            "box": [
+              0,
+              200,
+              1080,
+              855
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "end",
+          "start": 31,
+          "end": 37,
+          "logo": "03_LOGO/logo_shomi_kulob_official.png",
+          "logo_w": 380,
+          "logo_cy": 440
+        },
+        {
+          "type": "poster",
+          "start": 37,
+          "end": 42,
+          "poster": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
+          "photo": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
+          "kb": [
+            [
+              0.5,
+              0.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.5,
+              1.08
+            ]
+          ],
+          "grade": "none",
+          "blur": 30,
+          "shade": [
+            0.2,
+            0.2,
+            0.45
+          ],
+          "embers": 0.5,
+          "subtitle": "Шоми Кӯлоб — Таомҳои болаззат, маззаи хотирмон\n550 25 32 32 · Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат"
+        }
+      ]
+    },
+    "Story": {
+      "duration": 42,
+      "same_as": "Reels",
+      "scenes": [
+        {
+          "type": "logo_intro",
+          "start": 0,
+          "end": 2.5,
+          "logo": "03_LOGO/logo_shomi_kulob_official.png"
+        },
+        {
+          "type": "lines",
+          "start": 2.5,
+          "end": 6,
+          "lines": [
+            [
+              [
+                "Гурусна",
+                "w"
+              ],
+              [
+                "шудед?",
+                "w"
+              ]
+            ],
+            [
+              [
+                "Хӯрокҳои",
+                "gold",
+                108
+              ]
+            ],
+            [
+              [
+                "дӯстдоштаи шумо",
+                "w"
+              ]
+            ],
+            [
+              [
+                "дар Шоми Кӯлоб!",
+                "gold"
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "strip",
+          "start": 6,
+          "end": 31
+        },
+        {
+          "type": "dish",
+          "start": 6,
+          "end": 11,
+          "index": "1",
+          "name": [
+            "ОШ 1 БА 1"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "40С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_osh_1_ba_1.jpg",
+            "box": [
+              60,
+              170,
+              1020,
+              950
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 11,
+          "end": 16,
+          "index": "2",
+          "name": [
+            "ТАБАКА НА МАНГАЛ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "60С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_tabaka_na_mangal.jpg",
+            "box": [
+              60,
+              140,
+              1020,
+              930
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 16,
+          "end": 21,
+          "index": "3",
+          "name": [
+            "ФАРЕЛ ЖАРЕНЫ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "150С",
+            "currency": "/ КИЛО",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_farel_zhareny.jpg",
+            "box": [
+              0,
+              260,
+              1080,
+              900
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 21,
+          "end": 26,
+          "index": "4",
+          "name": [
+            "ЖАРЕНАЯ САРЁЛ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "70С",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_zharenaya_sarel.jpg",
+            "box": [
+              40,
+              170,
+              1040,
+              980
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "dish",
+          "start": 26,
+          "end": 31,
+          "index": "5",
+          "name": [
+            "ШАШЛИКИ ФАРШ"
+          ],
+          "price": {
+            "portion": "",
+            "amount": "26с",
+            "currency": "",
+            "cx": 830,
+            "cy": 1250
+          },
+          "cut": {
+            "src": "04_MENU/card_shashliki_farsh.jpg",
+            "box": [
+              0,
+              200,
+              1080,
+              855
+            ],
+            "ellipse": null,
+            "w": 900,
+            "cy": 975,
+            "wmin": 999,
+            "steam_cy": 640
+          }
+        },
+        {
+          "type": "end",
+          "start": 31,
+          "end": 37,
+          "logo": "03_LOGO/logo_shomi_kulob_official.png",
+          "logo_w": 380,
+          "logo_cy": 440
+        },
+        {
+          "type": "poster",
+          "start": 37,
+          "end": 42,
+          "poster": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
+          "photo": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
+          "kb": [
+            [
+              0.5,
+              0.5,
+              1.0
+            ],
+            [
+              0.5,
+              0.5,
+              1.08
+            ]
+          ],
+          "grade": "none",
+          "blur": 30,
+          "shade": [
+            0.2,
+            0.2,
+            0.45
+          ],
+          "embers": 0.5,
+          "subtitle": "Шоми Кӯлоб — Таомҳои болаззат, маззаи хотирмон\n550 25 32 32 · Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат"
+        }
+      ]
+    }
+  }
+}
