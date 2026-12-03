@@ -33,7 +33,7 @@
       ]
     ]
   },
-  "caption": "🔥 Гурусна шудед? Хӯрокҳои дӯстдоштаи шумо дар Шоми Кӯлоб!\n\n1. ОШ 1 БА 1 — 40С\n2. ТАБАКА НА МАНГАЛ — 60С\n3. ФАРЕЛ ЖАРЕНЫ — 150С / КИЛО\n4. ЖАРЕНАЯ САРЁЛ — 70С\n5. ШАШЛИКИ ФАРШ — 26с\n\n📞 Ҳамин ҳоло фармоиш диҳед: +992 934 41 41 41\n📞 550 25 32 32\n📍 Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат\n📷 Instagram: @shomi_kulob_restourant\n\nХуш омадед!\n\n#ШомиКулоб #shomi_kulob_restourant #Кулоб #Kulob #Тоҷикистон #Tajikistan #ош #плов #шашлык #табака #food #restaurant #reels",
+  "caption": "🔥 Гурусна шудед? Хӯрокҳои дӯстдоштаи шумо дар Шоми Кӯлоб!\n\n1. ОШ 1 БА 1 — 40С\n2. ТАБАКА НА МАНГАЛ — 60С\n3. ФАРЕЛ ЖАРЕНЫ — 150С / КИЛО\n4. ЖАРЕНАЯ САРЁЛ — 70С\n5. ШАШЛИКИ ФАРШ — 26с\n\n📞 Ҳамин ҳоло фармоиш диҳед: 550 25 32 32\n📍 Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат\n📷 Instagram: @shomi_kulob_restourant\n\nХуш омадед!\n\n#ШомиКулоб #shomi_kulob_restourant #Кулоб #Kulob #Тоҷикистон #Tajikistan #ош #плов #шашлык #табака #food #restaurant #reels",
   "variants": {
     "Reels": {
       "duration": 42,
@@ -83,7 +83,8 @@
         {
           "type": "strip",
           "start": 6,
-          "end": 31
+          "end": 31,
+          "phone": "550 25 32 32"
         },
         {
           "type": "dish",
@@ -241,7 +242,8 @@
           "end": 37,
           "logo": "03_LOGO/logo_shomi_kulob_official.png",
           "logo_w": 380,
-          "logo_cy": 440
+          "logo_cy": 440,
+          "phone": "550 25 32 32"
         },
         {
           "type": "poster",
@@ -322,7 +324,8 @@
         {
           "type": "strip",
           "start": 6,
-          "end": 31
+          "end": 31,
+          "phone": "550 25 32 32"
         },
         {
           "type": "dish",
@@ -480,7 +483,8 @@
           "end": 37,
           "logo": "03_LOGO/logo_shomi_kulob_official.png",
           "logo_w": 380,
-          "logo_cy": 440
+          "logo_cy": 440,
+          "phone": "550 25 32 32"
         },
         {
           "type": "poster",

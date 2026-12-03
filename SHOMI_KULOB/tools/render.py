@@ -123,7 +123,7 @@ def _end_screen(els, sc, s, maxw):
     els.append(dict(img=gfx.ring(int(118 * s), 3 * s), cx=540, cy=880 + oy, t0=t0 + 1.0,
                     t1=t1, anim="pulse", din=1.6))
     els.append(dict(img=ph, cx=540, cy=880 + oy, t0=t0 + 0.45, t1=t1, anim="pop", din=0.55))
-    num = "+992 934 41 41 41"
+    num = sc.get("phone", "+992 934 41 41 41")
     nf = _fit(num, "Oswald", 124, 700, maxw, s)
     els.append(dict(img=gfx.text_layer(num, nf, gfx.WHITE, s, glow=(255, 120, 40)), cx=540,
                     cy=1030 + oy, t0=t0 + 0.55, t1=t1, anim="rise", din=0.5))

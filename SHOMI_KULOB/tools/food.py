@@ -130,7 +130,7 @@ def strip(els, sc, s):
     ic = gfx.phone_icon(int(64 * s))
     f = gfx.font("Oswald", 56 * s, 600)
     txt = gfx.rich_line([("Фармоиш:", gfx.font("Montserrat", 40 * s, 700), "gold"),
-                         ("+992 934 41 41 41", f, gfx.WHITE)], s, gap=16)
+                         (sc.get("phone", "+992 934 41 41 41"), f, gfx.WHITE)], s, gap=16)
     pad = int(40 * s)
     W = ic.width + int(18 * s) + txt.width - pad
     comb = Image.new("RGBA", (W + 2 * pad, max(ic.height, txt.height)), (0, 0, 0, 0))

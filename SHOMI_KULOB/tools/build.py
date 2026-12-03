@@ -61,7 +61,8 @@ def srt(variant):
             if not txt:
                 continue
         elif sc["type"] == "end":
-            txt = "ШОМИ КУЛОБ — ҲАМИН ҲОЛО ФАРМОИШ ДИҲЕД!\n+992 934 41 41 41 · @shomi_kulob_restourant"
+            txt = ("ШОМИ КУЛОБ — ҲАМИН ҲОЛО ФАРМОИШ ДИҲЕД!\n"
+                   f"{sc.get('phone', '+992 934 41 41 41')} · @shomi_kulob_restourant")
         else:
             continue
         out.append(f"{n}\n{ts(sc['start'])} --> {ts(sc['end'])}\n{txt}\n")
