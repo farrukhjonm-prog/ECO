@@ -8,7 +8,7 @@
     1080,
     1920
   ],
-  "concept": "Dark-marble premium promo for five main dishes; each dish card (official photo, burned-in text bands cropped out) gets its own 5 s block with name, price badge and order strip. Names and prices copied verbatim from the official dish cards in 04_MENU/card_*.jpg. Ends with the supplied 'Шоми Кӯлоб' poster shown unmodified over its own blurred copy.",
+  "concept": "Dark-marble premium promo for five main dishes; each dish card (official photo, burned-in text bands cropped out) gets its own 5 s block with name, price badge and order strip. Names and prices copied verbatim from the official dish cards in 04_MENU/card_*.jpg. Uses the 'BBQ ШОМИ КӮЛОБ' logo.",
   "source_check": {
     "items": [
       [
@@ -36,13 +36,13 @@
   "caption": "🔥 Гурусна шудед? Хӯрокҳои дӯстдоштаи шумо дар Шоми Кӯлоб!\n\n1. ОШ 1 БА 1 — 40С\n2. ТАБАКА НА МАНГАЛ — 60С\n3. ФАРЕЛ ЖАРЕНЫ — 150С / КИЛО\n4. ЖАРЕНАЯ САРЁЛ — 70С\n5. ШАШЛИКИ ФАРШ — 26с\n\n📞 Ҳамин ҳоло фармоиш диҳед: 550 25 32 32\n📍 Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат\n📷 Instagram: @shomi_kulob_restourant\n\nХуш омадед!\n\n#ШомиКулоб #shomi_kulob_restourant #Кулоб #Kulob #Тоҷикистон #Tajikistan #ош #плов #шашлык #табака #food #restaurant #reels",
   "variants": {
     "Reels": {
-      "duration": 42,
+      "duration": 37,
       "scenes": [
         {
           "type": "logo_intro",
           "start": 0,
           "end": 2.5,
-          "logo": "03_LOGO/logo_shomi_kulob_official.png"
+          "logo": "03_LOGO/logo_bbq_shomi_kulob.jpg"
         },
         {
           "type": "lines",
@@ -240,50 +240,22 @@
           "type": "end",
           "start": 31,
           "end": 37,
-          "logo": "03_LOGO/logo_shomi_kulob_official.png",
+          "logo": "03_LOGO/logo_bbq_shomi_kulob.jpg",
           "logo_w": 380,
           "logo_cy": 440,
           "phone": "550 25 32 32"
-        },
-        {
-          "type": "poster",
-          "start": 37,
-          "end": 42,
-          "poster": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
-          "photo": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
-          "kb": [
-            [
-              0.5,
-              0.5,
-              1.0
-            ],
-            [
-              0.5,
-              0.5,
-              1.08
-            ]
-          ],
-          "grade": "none",
-          "blur": 30,
-          "shade": [
-            0.2,
-            0.2,
-            0.45
-          ],
-          "embers": 0.5,
-          "subtitle": "Шоми Кӯлоб — Таомҳои болаззат, маззаи хотирмон\n550 25 32 32 · Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат"
         }
       ]
     },
     "Story": {
-      "duration": 42,
+      "duration": 37,
       "same_as": "Reels",
       "scenes": [
         {
           "type": "logo_intro",
           "start": 0,
           "end": 2.5,
-          "logo": "03_LOGO/logo_shomi_kulob_official.png"
+          "logo": "03_LOGO/logo_bbq_shomi_kulob.jpg"
         },
         {
           "type": "lines",
@@ -481,38 +453,10 @@
           "type": "end",
           "start": 31,
           "end": 37,
-          "logo": "03_LOGO/logo_shomi_kulob_official.png",
+          "logo": "03_LOGO/logo_bbq_shomi_kulob.jpg",
           "logo_w": 380,
           "logo_cy": 440,
           "phone": "550 25 32 32"
-        },
-        {
-          "type": "poster",
-          "start": 37,
-          "end": 42,
-          "poster": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
-          "photo": "01_SOURCE_PHOTOS/poster_shomi_kulob_01.jpg",
-          "kb": [
-            [
-              0.5,
-              0.5,
-              1.0
-            ],
-            [
-              0.5,
-              0.5,
-              1.08
-            ]
-          ],
-          "grade": "none",
-          "blur": 30,
-          "shade": [
-            0.2,
-            0.2,
-            0.45
-          ],
-          "embers": 0.5,
-          "subtitle": "Шоми Кӯлоб — Таомҳои болаззат, маззаи хотирмон\n550 25 32 32 · Шаҳри Кӯлоб, маҳаллаи Ш. Шоҳин, наздики Коллеҷи санъат"
         }
       ]
     }
